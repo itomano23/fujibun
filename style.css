@@ -93,6 +93,7 @@ p {
   background-color: #fff;
   border: none;
   cursor: pointer;
+  color: #000;
 }
 .option.groups{
   font-size: 5rem;
@@ -154,9 +155,9 @@ footer{
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 80px;
+  height: 100px;
   background-color: #edece7;
-  font-size: 14px;
+  font-size: 28px;
   letter-spacing: 0.1em;
   font-family: "DotGothic16", sans-serif;
 }
