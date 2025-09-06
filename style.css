@@ -1,0 +1,162 @@
+html,
+body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+}
+
+.top {
+  height: 100vh;
+  background: url(images/first-view.jpg) 0 0 no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.top-contents {
+  text-align: center;
+}
+
+.top h1 {
+  text-align: center;
+  color: #fff;
+  text-shadow: 1px 1px 1px #999;
+  font-size: 200px;
+  font-family: "DotGothic16", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  margin: 0;
+}
+
+.top img {
+  width: 600px;
+}
+
+p {
+  padding-top: 280px;
+  text-align: center;
+  color: #333;
+}
+
+.survey-section {
+  height: 100vh;
+  background-color: #C8F0FD;
+}
+
+.question-top {
+  background-color: #F6E1BC;
+  height: 120px;
+}
+
+.question {
+  border-radius: 30px;
+  font-family: "DotGothic16", sans-serif;
+  width: 45rem;
+  padding: 20px 50px;
+  background-color: #FED3C9;
+  font-size: 4.9rem;
+  text-align: center;
+}
+
+.question-container {
+  height: 30%;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 0 100px 0;
+}
+
+.answer-container {
+  margin-top: 40px;
+  height: 30%;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.option-container {
+  gap: 3rem 4rem;
+  display: grid;
+  grid-template-columns: repeat(2, 35vw);
+}
+
+.option {
+  border-radius: 60px;
+  font-family: "DotGothic16", sans-serif;
+  font-size: 3.6rem;
+  width: 20rem;
+  height: 20rem;
+  background-color: #fff;
+  border: none;
+  cursor: pointer;
+}
+.option.groups{
+  font-size: 5rem;
+}
+.option.selected {
+  outline: 10px solid #F3A4A0;
+}
+
+@media (max-width: 360px) {
+  .question-container {
+    font-size: 16px;
+
+  }
+}
+
+.last {
+  height: 100vh;
+  background: url(images/last-view.jpg) 0 0 no-repeat;
+  text-align: center;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.last-contents {
+  text-align: center;
+  width: 100%;
+}
+
+.last h2 {
+  font-size: 45px;
+  text-align: center;
+  color: #fff;
+  text-shadow: 1px 1px 1px #999;
+  font-family: "DotGothic16", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.last img {
+  width: 600px;
+}
+.last button{
+  padding: 10px 24px;
+  border-radius: 9999px;
+  border: none;
+  background:#fff;
+  color: #000;
+  width: 80%;
+  cursor: pointer;
+  font-size: 80px;
+  font-family: "DotGothic16", sans-serif;
+  font-weight: 400;
+  font-size: normal;
+}
+footer{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 80px;
+  background-color: #edece7;
+  font-size: 14px;
+  letter-spacing: 0.1em;
+  font-family: "DotGothic16", sans-serif;
+}

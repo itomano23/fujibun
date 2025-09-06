@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>ふじぶん来場者アンケート</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
+  <link href='https://fonts.googleapis.com/css?family=Raleway:400,100' rel='stylesheet' type='text/css'>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <section class="top">
+    <div class="top-contents">
+      <h1>ふじぶん</h1>
+      <img src="images/pakura1.png" alt="">
+    </div>
+  </section>
+  <section class="survey-section" data-question="group">
+    <div class="question-top"></div>
+    <section class="question-container">
+      <div class="question">
+        Q.何人で<br>来ましたか？
+      </div>
+    </section>
+
+    <section class="answer-container">
+      <div class="option-container">
+        <button class="option groups" data-value="1人">１人</button>
+        <button class="option groups" data-value="2人">2人</button>
+        <button class="option groups" data-value="3人">3人</button>
+        <button class="option groups" data-value="4人">4人</button>
+        <button class="option groups" data-value="5人">5人</button>
+        <button class="option groups" data-value="6人">6人</button>
+      </div>
+    </section>
+  </section>
+
+  <section class="survey-section" data-question="age">
+    <div class="question-top"></div>
+    <section class="question-container">
+      <div class="question">
+        Q.あなたの年齢は？
+      </div>
+    </section>
+
+    <section class="answer-container">
+      <div class="option-container">
+        <button class="option" data-value="小学生以下">小学生以下</button>
+        <button class="option" data-value="中学生">中学生</button>
+        <button class="option" data-value="高校生">高校生</button>
+        <button class="option" data-value="大学生以上">大学生以上</button>
+      </div>
+    </section>
+  </section>
+
+  <section class="survey-section" data-question="favorite">
+    <div class="question-top"></div>
+    <section class="question-container">
+      <div class="question">
+        Q.今日一番観たい<br>
+        演目は？
+      </div>
+    </section>
+
+    <section class="answer-container">
+      <div class="option-container">
+        <button class="option" data-value="ダンススクールの発表">ダンススクールの発表</button>
+        <button class="option" data-value="在校生の発表">在校生の<br>発表</button>
+        <button class="option" data-value="合唱団">合唱団</button>
+        <button class="option" data-value="その他">その他</button>
+      </div>
+    </section>
+  </section>
+
+  <section class="survey-section" data-question="times">
+    <div class="question-top"></div>
+    <section class="question-container">
+      <div class="question">
+        Q.ふじぶんに来るのは何回目？
+      </div>
+    </section>
+
+    <section class="answer-container">
+      <div class="option-container">
+        <button class="option" data-value="1回目">1回目</button>
+        <button class="option" data-value="2回目">2回目</button>
+      </div>
+    </section>
+  </section>
+
+  <section class="last" id="last">
+    <div class="last-contents">
+      <button id="submitBtn">送信</button>
+      <h2>ありがとうございました！</h2>
+      <img src="images/pakura1.png" alt="">
+    </div>
+  </section>
+  <footer>
+    @fujibun ! aoharu.
+  </footer>
+
+</body>
+<script src="script.js"></script>
+</html>
